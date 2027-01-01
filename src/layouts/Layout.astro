@@ -37,7 +37,6 @@ const currentPath = Astro.url.pathname;
           <a href="/" class:list={[{ active: currentPath === '/' }]}>About</a>
           <a href="/publications" class:list={[{ active: currentPath === '/publications' || currentPath === '/publications/' }]}>Research</a>
           <a href="/notes" class:list={[{ active: currentPath === '/notes' || currentPath === '/notes/' }]}>Notes</a>
-          <a href="/cv" class:list={[{ active: currentPath === '/cv' || currentPath === '/cv/' }]}>CV</a>
         </div>
       </nav>
     </header>

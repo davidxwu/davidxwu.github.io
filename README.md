@@ -26,10 +26,10 @@ src/
 ├── content/news/     # News announcements (Markdown)
 ├── data/             # Publications data (TypeScript)
 ├── layouts/          # Base layout
-└── pages/            # Routes (about, publications, cv)
+└── pages/            # Routes (about, publications, notes)
 public/
 ├── img/              # Profile picture
-└── pdf/              # CV and papers
+└── pdf/              # Papers
 ```
 
 ## Deployment
